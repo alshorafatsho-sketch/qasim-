@@ -1,0 +1,5 @@
+{
+  "name": "AI Coloring Page Creator",
+  "description": "An AI-powered application to generate custom, high-quality coloring pages. Choose from various categories and paper sizes, add your own descriptions, and create up to 100 unique pages at a time in a beautiful 3D Pixar style.",
+  "requestFramePermissions": []
+}
